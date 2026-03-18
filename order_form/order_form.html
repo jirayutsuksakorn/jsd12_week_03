@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Coffee</title>
+</head>
+
+<body>
+    <form action="/order_form/order_detial.html" method="get" align="center">
+
+        <label for="coffee_type">Type of Coffee</label>
+        <select id="coffee_type" name="coffee_type">
+            <option value="hot_coffee">Hot Coffee</option>
+            <option value="ice_coffee">Ice Coffee</option>
+        </select>
+        <br>
+
+        <label for="coffee_bean">Coffee Bean</label>
+        <select id="coffee_bean" name="coffee_bean">
+            <option value="light_roast">Light roast</option>
+            <option value="medium_roast">Medium roast</option>
+            <option value="dark_roast">Dark roast</option>
+        </select>
+        <br>
+
+        <label for="coffee_menu">Coffee Menu</label>
+        <select id="coffee_menu" name="coffee_menu">
+            <option value="espresso">Esspresso</option>
+            <option value="americano">Americano</option>
+            <option value="long_black">Long Black</option>
+            <option value="latte">Latte</option>
+        </select>
+        <br>
+
+        <label for="sweetness_level">Sweetness level</label>
+        <select id="sweetness_level" name="sweetness_level">
+            <option value="sweetness_less">Less Sweet</option>
+            <option value="sweetness_medium">Medium Sweet</option>
+            <option value="sweetness_very">Very Sweet</option>
+        </select>
+        <br>
+
+        <label for="size_coffe">Size</label>
+        <select id="size_coffe" name="size_coffe">
+            <option value="size_short">Short</option>
+            <option value="size_tall">Tall</option>
+            <option value="size_grand">Grand</option>
+        </select>
+        <br>
+
+
+        <label for="take_away">Take Away</label>
+        <input type="radio" id="take_away" name="take_away" value="take_away">
+
+        <label for="dine_in">Dine In</label>
+        <input type="radio" id="dine_in" name="take_away" value="dine_in">
+        <br>
+
+        <div>
+            <label for="tele_number">Phone Number</label>
+            <input type="tel" id="tele_number" name="tele_number">
+        </div>
+
+        <label for="comment_id">Comment</label>
+        <textarea id="comment_id" name="comment_id" rows="4" cols="50"></textarea>
+        <br>
+        <button>Order Now</button>
+
+    </form>
+</body>
+
+</html>
